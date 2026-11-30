@@ -1,11 +1,19 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My Django Website</title>
+    <title>Student Result</title>
 </head>
 <body>
-    <h1>Welcome to Django!</h1>
-    <p>This is my first Django template.</p>
-    <button>Click Me</button>
+
+    <h1>Student: {{ name }}</h1>
+
+    <h2>Marks: {{ marks }}</h2>
+
+    {% if marks >= 40 %}
+        <h3>You passed the exam!</h3>
+    {% else %}
+        <h3>You failed the exam.</h3>
+    {% endif %}
+
 </body>
 </html>

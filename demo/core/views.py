@@ -1,7 +1,14 @@
 from django.shortcuts import render
 
 # Create your views here.
-from django.http import HttpResponse
-
 def home(request):
-    return render(request, "core/home.html")
+
+    name = "Chandan"
+    marks = 78
+
+    context = {
+        "name": name,
+        "marks": marks
+    }
+
+    return render(request, "core/home.html", context)
