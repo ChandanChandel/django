@@ -4,16 +4,12 @@
     <title>Student Result</title>
 </head>
 <body>
+<h1>My Skills</h1>
 
-    <h1>Student: {{ name }}</h1>
-
-    <h2>Marks: {{ marks }}</h2>
-
-    {% if marks >= 40 %}
-        <h3>You passed the exam!</h3>
-    {% else %}
-        <h3>You failed the exam.</h3>
-    {% endif %}
-
+<ul>
+    {% for skill in skills %}
+        <li>{{ forloop.counter }}. {{ skill }}</li>
+    {% endfor %}
+</ul>
 </body>
 </html>
