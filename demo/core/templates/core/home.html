@@ -1,15 +1,19 @@
+{% load static %}
+
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Student Result</title>
+    <title>My Django Website</title>
+
+    <link rel="stylesheet" href="{% static 'core/css/style.css' %}">
 </head>
 <body>
-<h1>My Skills</h1>
 
-<ul>
-    {% for skill in skills %}
-        <li>{{ forloop.counter }}. {{ skill }}</li>
-    {% endfor %}
-</ul>
+    <h1>Welcome to Django!</h1>
+
+    <p>This is my first styled Django website.</p>
+
+    <button>Click Me</button>
+
 </body>
 </html>

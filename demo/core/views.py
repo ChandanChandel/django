@@ -3,10 +3,14 @@ from django.shortcuts import render
 # Create your views here.
 def home(request):
 
-    skills = ["Python", "Django", "SQL", "HTML", "CSS"]
-
+    name = "Chandan"
+    marks = 82
+    subjects = ["Python", "DBMS", "Networking", "Maths"]
+    
     context = {
-        "skills": skills
+        "name": name,
+        "marks": marks,
+        "subjects": subjects
     }
 
     return render(request, "core/home.html", context)
