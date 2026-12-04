@@ -7,6 +7,7 @@ body {
 
 h1 {
     color: #2563eb;
+    font-size: 40px;
 }
 
 p {
@@ -22,3 +23,24 @@ button {
     border-radius: 8px;
     cursor: pointer;
 }
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin: 0 auto;
+  max-width: 600px;
+  margin-top: 20px;
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #333;
+}
+
+.card p {
+  color: #666;
+  line-height: 1.5;
+}   

@@ -1,19 +1,30 @@
+
 {% load static %}
 
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My Django Website</title>
-
+    <title>Greeting App</title>
     <link rel="stylesheet" href="{% static 'core/css/style.css' %}">
 </head>
 <body>
 
-    <h1>Welcome to Django!</h1>
+    <h1>Greeting App</h1>
 
-    <p>This is my first styled Django website.</p>
+    <form method="POST">
+        {% csrf_token %}
 
-    <button>Click Me</button>
+        <label for="username">Enter your name:</label>
+
+        <input type="text" id="username" name="username"
+               placeholder="Your name">
+
+        <button type="submit">Submit</button>
+    </form>
+
+    {% if greeting %}
+        <h2>{{ greeting }}</h2>
+    {% endif %}
 
 </body>
 </html>
