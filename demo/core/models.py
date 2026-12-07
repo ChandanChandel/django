@@ -7,7 +7,6 @@ class Student(models.Model):
     age = models.IntegerField()
     email = models.EmailField()
     city = models.CharField(max_length=100)
-
     def __str__(self):
         return self.name
 
